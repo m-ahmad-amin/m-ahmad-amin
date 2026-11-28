@@ -26,6 +26,9 @@
       .bar1 { animation: eq 1.8s ease-in-out infinite; transform-origin: 18px 110px; }
       .bar2 { animation: eq 1.8s ease-in-out infinite 0.3s; transform-origin: 25px 110px; }
       .bar3 { animation: eq 1.8s ease-in-out infinite 0.6s; transform-origin: 32px 110px; }
+      .tw1 { animation: tw 2.7s ease-in-out infinite; }
+      .tw2 { animation: tw 3.4s ease-in-out infinite 0.8s; }
+      .tw3 { animation: tw 3.0s ease-in-out infinite 1.5s; }
       @keyframes breathe {
         0%, 100% { transform: scale(0.96); opacity: 0.45; }
         50% { transform: scale(1.06); opacity: 0.85; }
@@ -34,8 +37,20 @@
         0%, 100% { transform: scaleY(0.45); opacity: 0.55; }
         50% { transform: scaleY(1); opacity: 1; }
       }
+      @keyframes tw {
+        0%, 100% { opacity: 0.2; }
+        50% { opacity: 0.95; }
+      }
     </style>
   </defs>
+
+  <!-- Subtle twinkling stars matching the duck section -->
+  <circle cx="88" cy="22" r="2" fill="#fde68a" class="tw1"/>
+  <circle cx="240" cy="128" r="1.6" fill="#cbd5e1" class="tw2"/>
+  <circle cx="380" cy="26" r="1.8" fill="#93c5fd" class="tw3"/>
+  <circle cx="515" cy="118" r="2" fill="#86efac" class="tw1"/>
+  <circle cx="620" cy="34" r="2.2" fill="#fde68a" class="tw2"/>
+  <circle cx="675" cy="124" r="1.6" fill="#cbd5e1" class="tw3"/>
 
   <!-- Soft breathing halo behind circular photo -->
   <circle cx="790" cy="75" r="68" fill="url(#haloGrad)" class="halo"/>

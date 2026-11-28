@@ -18,6 +18,8 @@
 
 ### Connect with me
 
+<img src="./assets/stars-divider.svg" width="100%" alt="" />
+
 <p align="center">
   <a href="https://ahmad-portfoliowebsite.netlify.app"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg" /><img src="./assets/btn-portfolio-dark.svg" alt="Portfolio" /></picture></a>
   <a href="https://www.linkedin.com/in/m-ahmad-amin"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg" /><img src="./assets/btn-linkedin-dark.svg" alt="LinkedIn" /></picture></a>
