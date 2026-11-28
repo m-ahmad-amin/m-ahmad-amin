@@ -1,4 +1,7 @@
-# Hi, I'm Ahmad 👋
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/masthead-light.svg" />
+  <img src="./assets/masthead-dark.svg" width="100%" alt="Muhammad Ahmad Amin" />
+</picture>
 
 ### AI Research Assistant | Full Stack Engineer | Building efficient ML for the real world
 
@@ -8,17 +11,17 @@
 - Solved 420+ DSA problems on **LeetCode**, ranking in the top 3% globally.
 - Want to know more? Check out my **[portfolio website](https://ahmad-portfoliowebsite.netlify.app)**.
 
-<a href="https://ahmad-portfoliowebsite.netlify.app/">
-  <img src="https://res.cloudinary.com/dzzrxqiho/image/upload/v1791011206/Screenshot_2026-10-03_120357_exdaig.png" alt="Skills" />
-</a>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/skills-pet-light.svg" />
+  <img src="./assets/skills-pet-dark.svg" width="100%" alt="Tech Stack & Code Pet" />
+</picture>
 
 ### Connect with me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin)](https://www.linkedin.com/in/m-ahmad-amin)
-[![Email](https://img.shields.io/badge/Email-red?logo=gmail)](mailto:mahmadamindw@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-black?logo=github)](https://github.com/m-ahmad-amin)
-[![LeetCode](https://img.shields.io/badge/LeetCode-orange?logo=leetcode)](https://leetcode.com/u/mahmadamindw)
-
-<div>
-  <img style="width:100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt" />
-</div>
+<p align="center">
+  <a href="https://ahmad-portfoliowebsite.netlify.app"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg" /><img src="./assets/btn-portfolio-dark.svg" alt="Portfolio" /></picture></a>
+  <a href="https://www.linkedin.com/in/m-ahmad-amin"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg" /><img src="./assets/btn-linkedin-dark.svg" alt="LinkedIn" /></picture></a>
+  <a href="https://www.kaggle.com/ahmadamindw"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-kaggle-light.svg" /><img src="./assets/btn-kaggle-dark.svg" alt="Kaggle" /></picture></a>
+  <a href="https://leetcode.com/u/mahmadamindw"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-leetcode-light.svg" /><img src="./assets/btn-leetcode-dark.svg" alt="LeetCode 420+" /></picture></a>
+  <a href="mailto:mahmadamindw@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg" /><img src="./assets/btn-email-dark.svg" alt="Email" /></picture></a>
+</p>
